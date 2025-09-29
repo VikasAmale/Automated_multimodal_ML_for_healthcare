@@ -1,8 +1,9 @@
+scikit-learn
+matplotlib
+seaborn
 streamlit
 tensorflow
 pandas
 numpy
-Pillow
-scikit-learn
-matplotlib
-seaborn
+pillow
+plotly
