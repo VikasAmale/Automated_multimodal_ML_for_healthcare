@@ -1,0 +1,80 @@
+[
+    {
+        "name": "PAT_16_24_691.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6053587794303894,
+        "timestamp": 1759154624.9288883
+    },
+    {
+        "name": "PAT_15_23_240.png",
+        "prediction": "Basal cell carcinoma",
+        "confidence": 0.6945875287055969,
+        "timestamp": 1759155082.1552818
+    },
+    {
+        "name": "PAT_15_1001_749.png",
+        "prediction": "Basal cell carcinoma",
+        "confidence": 0.5847967863082886,
+        "timestamp": 1759155143.9886882
+    },
+    {
+        "name": "PAT_15_1001_749.png",
+        "prediction": "Basal cell carcinoma",
+        "confidence": 0.5847967863082886,
+        "timestamp": 1759155508.3187644
+    },
+    {
+        "name": "PAT_16_24_691.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6053587794303894,
+        "timestamp": 1759155837.0084224
+    },
+    {
+        "name": "PAT_15_3138_959.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.9714411497116089,
+        "timestamp": 1759155897.9141304
+    },
+    {
+        "name": "PAT_13_21_350.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6291077136993408,
+        "timestamp": 1759155937.1891792
+    },
+    {
+        "name": "PAT_170_264_785.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.5960288643836975,
+        "timestamp": 1759156258.9853213
+    },
+    {
+        "name": "PAT_13_21_350.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6291077136993408,
+        "timestamp": 1759156493.0095165
+    },
+    {
+        "name": "PAT_13_21_350.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6291077136993408,
+        "timestamp": 1759156661.0416698
+    },
+    {
+        "name": "PAT_14_22_850.png",
+        "prediction": "Basal cell carcinoma",
+        "confidence": 0.745542049407959,
+        "timestamp": 1759156702.0129962
+    },
+    {
+        "name": "PAT_8_15_820.png",
+        "prediction": "Basal cell carcinoma",
+        "confidence": 0.701475203037262,
+        "timestamp": 1759156951.3396068
+    },
+    {
+        "name": "PAT_16_24_691.png",
+        "prediction": "Actinic keratoses",
+        "confidence": 0.6053587794303894,
+        "timestamp": 1759157091.0459852
+    }
+]
